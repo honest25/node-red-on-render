@@ -1,0 +1,8 @@
+{
+  "name": "node-red-on-render",
+  "private": true,
+  "version": "1.0.0",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node-red" },
+  "dependencies": { "node-red": "^4.0.0" }
+}
